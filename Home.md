@@ -9,10 +9,3 @@ Team Members: Alicia Curths, Trevor Thompson, Michael Bell, Dylan Mills, Andrew 
 Current Sprint: Sprint 1 - Foundation and Setup (April 28 to May 4 2026)
 
 Repository: https://github.com/bsu-tool/bsu-tool
-
-## Quick Links:
-* Meeting Notes
-* USB Device Candidates
-* USB Crash Course Resources
-* Sponsor Communication Log
-* Decisions Log
