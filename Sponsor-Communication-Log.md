@@ -2,6 +2,8 @@
 
 ## Purpose
 
+_**This log is maintained as part of our commitment to transparent open source development. All entries are summaries and do not contain private or sensitive information.**_
+
 Every significant interaction with Bart is logged here so the full team stays informed and we have a record. This also serves as evidence for our mid-project presentation that we have been actively engaging our sponsor.
 
 ---
