@@ -56,11 +56,11 @@ Based on the proposal and Bart's guidance, prioritize learning these in order:
 
 Add your notes here as you learn. What did you find useful, what was confusing, what did Claude explain well. This helps everyone and feeds into our documentation requirements.
 
-| Team Member | Key Takeaway | Resource Used |
-|-------------|-------------|---------------|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Team Member | Topic | Key Takeaway | Resource Used |
+|-------------|-------------|---------------|---------------|
+| Trevor | Endpoints | USBs have up to 16 endpoint numbers (0-15), but each number can have two endpoint addresses - one for each direction. EP0 is the control endpoint. It is special because it allows bidirectional communication in a single request. It is used for device config, reading device descriptors, setting device states, and vendor-specific commands. EP0 uses endpoint address 0x00 (OUT: host→device) and 0x80 (IN: device→host). All other endpoint addresses are 0x01→0x0F for OUT (host→device) and 0x81→0x8F for IN (device→host). For example, endpoint 4 can use address 0x04 (OUT) and/or 0x84 (IN), depending on what the device implements. | Claude-Code |
+| Trevor | URB |   A URB is a host-side data structure (like a class object) that the host creates for every USB transfer. It has fixed fields including urb_id, timestamp, urb_type (submit or complete), transfer_type, endpoint, device, status, length, and payload. When the host needs data from a device, it creates a new URB, sets the metadata fields (endpoint, direction, transfer type), and allocates an empty payload buffer. The host then polls the device with wire packets. The device responds with wire packets containing data. The host receives this data from the wire and writes it into the URB's payload buffer, then updates the status field to mark it complete. The host copies the payload data to the application, which uses the endpoint and payload bytes to determine what action to take. Finally, the host frees the URB. The device never sees or touches URBs—they exist only in the host's kernel memory. usbmon passively snapshots these URBs (at submit and complete) and saves them to a pcap file. | Claude-Code |
+| Trevor | Wire packets | Communication is done through electrical voltage patterns on the USB cable wires (D+ and D-). These electrical signals represent three packet types: TOKEN (host request), DATA (payload), and HANDSHAKE (acknowledge). The host's USB controller hardware decodes these voltage patterns, and the kernel uses the decoded information to fill URB fields. Wire packets are purely electrical signals—the device sends voltage changes, not data structures. | Claude-Code |
+| | | | |
+| | | | |
+| | | | |
