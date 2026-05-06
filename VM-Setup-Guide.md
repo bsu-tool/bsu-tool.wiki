@@ -334,6 +334,41 @@ The VM is now a standard Ubuntu 24.04 machine. You can install git, clone the bs
 
 ---
 
+## Terminal-Only Mode (Optional, Lightweight) - NOT TESTED YET! 
+(Sourced from Claude, will update this section once tested & confirmed)
+ 
+Ubuntu's desktop environment uses 1–2 GB of RAM on its own. If memory is tight, you can boot the VM into terminal-only mode and reclaim that overhead. This is useful for running long installations, capture sessions, or development work where you don't need a GUI.
+ 
+To switch to terminal-only mode from a running desktop session:
+ 
+```bash
+sudo systemctl isolate multi-user.target
+```
+ 
+The screen will go black. Press **Right Ctrl** (the VirtualBox host key) to release keyboard capture, then use the VirtualBox menu: **Input → Keyboard → Insert Ctrl+Alt+F3** to reach a text login prompt. Log in with your Ubuntu username and password.
+ 
+To return to the desktop:
+ 
+```bash
+sudo systemctl isolate graphical.target
+```
+ 
+To make terminal-only mode the default at every boot:
+ 
+```bash
+sudo systemctl set-default multi-user.target
+```
+ 
+To revert back to booting into the desktop:
+ 
+```bash
+sudo systemctl set-default graphical.target
+```
+ 
+When running in terminal-only mode, you can still use all command-line tools (`tshark`, `claude`, `git`, `python3`, etc.). You only lose Wireshark's GUI — use `tshark` for captures instead.
+ 
+---
+
 ## Troubleshooting
 
 **VM display shows `vmwgfx` errors on boot:** The Graphics Controller is set to VMSVGA. Power off the VM, go to **Settings → Display**, change Graphics Controller to **VBoxSVGA**, and restart.
