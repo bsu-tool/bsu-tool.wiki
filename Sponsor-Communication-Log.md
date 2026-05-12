@@ -100,6 +100,40 @@ Every significant interaction with Bart is logged here so the full team stays in
 
 ---
 
+## May 5 2026 — Claude Accounts Procurement
+**Medium:** Email
+
+**Participants:** Ariella Marchuk, Elisa Salgado (PSU purchasing), Bart Massey (CC)
+
+**Summary:** Ariella emailed Elisa Salgado per Bart's instruction to arrange Claude account purchases for the team. Requested Claude Max 5x for Ariella and one other team member, Claude Pro for remaining five members (~$300/month total). Bart CC'd.
+
+**Key decisions made:** Account tier selection confirmed: Max 5x for TL and primary developer, Pro for rest of team.
+
+**Outcome:** Awaiting confirmation from PSU purchasing.
+
+---
+
+## May 11 2026 — Device Selection and Architecture Questions
+**Medium:** Text message + Email
+
+**Participants:** Ariella Marchuk, Bart Massey, Wu-Chang Feng
+
+**Summary:** 
+- Ariella texted Bart two questions: (1) capture workflow — should tshark be wrapped inside MCP tools or run manually by the user, and (2) Goodix fingerprint reader proposed as primary test device by Alicia Curths. 
+- Bart replied confirming the fingerprint reader is acceptable provided no secret key extraction, and that the eventual tool should wrap captures via MCP but starting with manual tshark captures is fine for now. 
+- Ariella followed up with a full email to both Bart and Wu-Chang attaching Alicia's privacy and sanitization analysis document.
+
+**Key decisions made:** 
+- Capture workflow confirmed — tshark wrapped inside MCP tools is the target architecture. 
+- Manual tshark captures acceptable for Milestone 1. 
+- Goodix fingerprint reader approved as test device subject to sanitization plan.
+
+**Outcome:** 
+
+Meeting scheduled for May 12 2026 at 1600 via Zoom with Bart and Wu-Chang. Wu-Chang confirmed as co-sponsor with focus on MCP server construction and deployment.
+
+---
+
 ## Template for Future Entries
 
 **Date:**
