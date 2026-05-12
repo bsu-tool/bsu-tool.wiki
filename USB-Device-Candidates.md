@@ -22,7 +22,6 @@ Bart's advice: find Linux device drivers for weird hardware first, then that tel
 | Numato Lab 8-Channel USB Relay | https://numato.com/product/8-channel-usb-relay-module | ~$35-40 | Order direct from numato.com | More channels, more interesting protocol |
 | Numato Lab 1-Channel USB Relay | https://numato.com/product/1-channel-usb-powered-relay-module | ~$15 | Order direct from numato.com | Simplest possible device, good starting point |
 | lctech-inc 1-Channel USB Relay (CH340 chip) | https://www.ebay.com/sch/i.html?_nkw=lctech+usb+relay+ch340 | ~$5-8 | eBay, ships from China | Uses CH340 USB to serial chip, vendor specific serial protocol, Linux ch341 driver built into kernel |
-| Generic USB HID Relay 1-4 Channel | https://www.ebay.com/sch/i.html?_nkw=5v+usb+relay+programmable+computer+control | ~$5-10 | eBay, widely available | HID based, open source Linux driver available at github.com/pavel-a/usb-relay-hid | 
 | RTL-SDR (RTL2832U) | need link | around $25 | need link to know |  uses an open source Linux driver (librtlsdr) |
 
 
