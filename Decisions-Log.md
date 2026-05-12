@@ -108,6 +108,47 @@ This log is maintained as part of our commitment to transparent open source deve
 
 ---
 
+## May 5 2026 — Capture Workflow: MCP-Wrapped tshark
+
+**Decision**: The target architecture wraps the capture process inside MCP tools so Claude controls capture start, stop, and device identification. tshark remains the underlying capture tool.
+
+**Reasoning**: Trevor proposed this approach with a detailed architecture diagram. Alicia confirmed it is technically feasible. Bart confirmed on May 11 via text: "the eventual tool should run its own captures via MCP, but starting with tshark captures to get things going makes sense." The proposal language also supports this reading: "the analyst's only required physical intervention is operating the device during capture."
+
+**Implications**: MCP tools will include get_bus, start_cap, add_marker, stop_cap, and compile_data. The analyst physically operates the device but does not need to run terminal commands. Manual tshark captures are acceptable for Milestone 1 while the MCP capture wrapper is being built.
+
+---
+
+## May 5 2026 — pcap-ng Architecture: Internal Layering
+
+**Decision**: pcap-ng parsing is kept internal to bsu_tool.pcapng and is not exposed directly to MCP. Only the URB decoder layer is public-facing.
+
+**Reasoning**: Proposed by Alicia Curths with architecture diagram. Fewer MCP integration points makes the interface cleaner and easier to test independently. The URB decoder receives a path to a .pcapng file, uses the pcapng module internally to parse blocks, extracts decoded URB data, and hands that to MCP. The pcapng layer and URB layer can be tested independently.
+
+**Implications**: bsu_tool.pcapng is an internal implementation detail. External code should import from bsu_tool.urb, not bsu_tool.pcapng directly.
+
+---
+
+## May 11 2026 — Primary Test Device: Goodix Fingerprint Reader
+
+**Decision**: The Goodix fingerprint reader (USB ID 27c6:63ac, built into Alicia Curths' Dell laptop) is approved as a primary test device subject to the sanitization plan documented by Alicia.
+
+**Reasoning**: Device has a fully vendor-specific protocol (bInterfaceClass = 255), one interface, two bulk endpoints, and an open source Linux driver (libfprint/goodixmoc) available for ground-truth validation. Bart approved on May 11 with the condition that no secret key extraction is involved. Alicia's privacy analysis confirmed captures contain no raw fingerprint images. only abstracted template data and user identifiers which will be sanitized before committing to the public repo.
+
+**Implications**: Raw enrollment captures are private and never committed to the repo. Public test fixtures will be sanitized using a utility written as part of the decoder work. Wu-Chang Feng will review the sanitization plan given his security background.
+
+---
+
+## May 11 2026 — Co-Sponsor: Wu-Chang Feng
+
+**Decision**: Wu-Chang Feng (PSU CS) confirmed as co-sponsor with focus on MCP server construction, hosting, and deployment.
+
+**Reasoning**: Bart suggested Wu-Chang as co-sponsor. Wu-Chang confirmed via email on May 7 that he is happy to be involved. His specific focus is implementation and deployment issues related to MCP server construction and hosting.
+
+**Implications**: Wu-Chang joins Bart as a point of contact for MCP architecture questions. First team meeting with Wu-Chang scheduled for May 12 2026 at 1600.
+
+
+---
+
 ## Template for Future Entries
 
 **Date:**
