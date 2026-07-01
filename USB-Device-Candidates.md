@@ -30,4 +30,9 @@ Bart's advice: find Linux device drivers for weird hardware first, then that tel
 Get at least one Numato and one SainSmart so we have two different vendor protocols to analyze. This directly satisfies Milestone 2 requirement of validating against at least two reference devices. Numato devices should be ordered directly from numato.com rather than Amazon.
 
 ## Status
-No devices purchased yet. Pending review on all candidates.
+
+Primary test device CONFIRMED: Goodix fingerprint reader (USB 27c6:63ac, on Alicia's Dell), vendor-specific protocol, open-source driver (libfprint/goodixmoc) for ground truth. See the May 11 2026 Decisions-Log entry.
+
+Secondary test device: ChaosKey
+
+Tertiary test device: TBD
