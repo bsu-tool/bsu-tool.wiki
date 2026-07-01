@@ -1,4 +1,4 @@
-# bsu-tool: Team Ariella for SS26 PSU CS Capstone
+# bsu-tool: SS26 PSU CS Capstone
 #### Project: Behavioral Sleuth for USB: an AI assisted USB protocol analysis tool
 #### Sponsors: Bart Massey [bart@cs.pdx.edu](mailto:bart@cs.pdx.edu) & Wu-Chang Feng
 #### Capstone Coordinator / Supervisor: Bruce Irvin
