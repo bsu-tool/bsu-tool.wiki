@@ -5,8 +5,6 @@
 <p><strong>Legend:</strong> <code>[x]</code> = complete · <code>[ ]</code> = not yet done. Items are grouped by milestone; features completed ahead of their nominal milestone are checked off in the milestone they belong to.</p>
 <p><strong>Scope note:</strong> covers implemented work plus the planned features for Milestones 2, 3, and 4, ending with the proposal's stretch goals.</p>
 <hr>
-<h2>Rough timeline</h2>
-<p>20-week plan, four five-week milestones. As of late May 2026 the team is roughly <strong>week 7 of 20 — mid-Milestone 2</strong>, with about <strong>3 months (~13 weeks) remaining</strong>. Calendar months are approximate.</p>
 
 Milestone | Theme | Weeks | Approx. | Status
 -- | -- | -- | -- | --
