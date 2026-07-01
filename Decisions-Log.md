@@ -149,6 +149,49 @@ This log is maintained as part of our commitment to transparent open source deve
 
 ---
 
+  ## June 2 2026 — Architecture Approved + Term 2 Scope (Wu-Chang Feng)
+
+  **Decision:** Wu-Chang approved the architecture as drawn ("I actually think this is the right
+  architectural approach"). Term 2 adds three process/scope items on top of the MCP tools: a Skills
+  layer, token-frugal tool design, and spec-first development. A Karpathy-style knowledge wiki is
+  tracked as an optional stretch.
+
+  **Reasoning:** Skills encode reusable USB-analysis workflows on top of the tools; token-frugal
+  design reduces cost and hallucination; spec-first ("measure many times, cut once") reduces rework.
+  Positioned for the capstone/job market as "harness engineering."
+
+  **Implications:** One small skill per team member (built once the underlying tools exist). Tools
+  return the minimum a skill needs. Detailed spec precedes any Claude Code build work.
+
+---
+
+  ## June 4 2026 — Pre-Mid-Project Sponsor Guidance (Bart Massey)
+
+  **Decision(s):**
+  - Isochronous transfers are out of scope and needs to be stated in every doc
+  - Decoding USB descriptors (device / config / endpoint) and the initial device
+    negotiation/enumeration is a **committed feature** and is crucial input for the
+    AI's analysis.
+  - Do not reflexively exclude HID / standard classes since the real scope line is vendor-specific
+    *behavior*, not the device-class label.
+  - **Git policy:** Claude commits only when explicitly asked, in scoped, non-amended commits, with
+    the ask-before-commit hook ON; a human pushes to upstream. Advised in this meeting to never let Claude push.
+  - **Process = V-model:** humans write the spec + high-level architecture; Claude checks the spec and
+    does detailed design. Lock spec-derived acceptance tests and design-derived unit tests (Claude
+    must ask before changing a test). No one-shot coding; module-by-module.
+  - Branch model: adopt a dev branch + feature branches; keep git history clean; prune merged branches.
+  - Meetings: once weekly during the summer, whoever is useful.
+
+  **Reasoning:** Interrupt transfers aren't necessarily periodic; descriptors are hard but essential;
+  Claude is weak at requirements/spec/architecture but decent at detailed design, so lock the tests
+  and force explicit negotiation on any test change.
+
+  **Implications:** New backlog ticket for descriptor/enumeration decoding (high-prio). Docs must tell
+  one consistent "built now (file-based) vs planned (MCP-wrapped tshark live capture)" story. 
+
+
+---
+
 ## Template for Future Entries
 
 **Date:**
