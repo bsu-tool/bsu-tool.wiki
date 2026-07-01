@@ -33,6 +33,9 @@ Get at least one Numato and one SainSmart so we have two different vendor protoc
 
 Primary test device CONFIRMED: Goodix fingerprint reader (USB 27c6:63ac, on Alicia's Dell), vendor-specific protocol, open-source driver (libfprint/goodixmoc) for ground truth. See the May 11 2026 Decisions-Log entry.
 
-Secondary test device: ChaosKey
+Secondary test device: 
+| Device | Link | Price | Availability | Notes |
+|--------|------|-------|-------------|-------|
+| ChaosKey (Bart Massey / Keith Packard) | https://altusmetrum.org/ChaosKey/ | ~$40 | given to us to borrow, from Bart | Open-source USB true-RNG; open hardware+driver = excellent ground truth.|
 
 Tertiary test device: TBD
