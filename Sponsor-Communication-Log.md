@@ -134,6 +134,27 @@ Meeting scheduled for May 12 2026 at 1600 via Zoom with Bart and Wu-Chang. Wu-Ch
 
 ---
 
+  ## June 4 2026 — Pre-Mid-Project Call
+  **Medium:** video call
+
+  **Participants:** Ariella & Bart 
+
+  **Summary:** WIP review one week before the mid-project meeting. Bart said the team is well on its
+  way. Key guidance: isochronous out of scope everywhere; descriptors + device negotiation must be
+  captured/decoded (crucial for the AI); don't reflexively exclude HID (scope line = vendor-specific
+  behavior); adopt a V-model with locked tests; git discipline (Claude never pushes, commit only when
+  asked, no amend); dev + feature branch model; weekly summer meetings. Reiterated "ChaosKey" as
+  target device. Noted the pcap-ng writer is a different style than he expected.
+
+  **Key decisions made:** See the June 4 2026 entries in the Decisions Log.
+
+  **Outcome:** Direction confirmed for Term 2; open items to resolve, file-vs-live capture story, HID
+  scope, descriptor milestone, ChaosKey as a second reference device.
+
+
+---
+
+
 ## Template for Future Entries
 
 **Date:**
